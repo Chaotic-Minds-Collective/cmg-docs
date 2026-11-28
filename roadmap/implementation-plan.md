@@ -11,8 +11,10 @@
 - [x] Role assignment and server/service provisioning CLIs.
 - [x] Website account, store, server and mods page foundations.
 - [x] Shared typed SDK contracts and Core client.
-- [ ] Fresh PostgreSQL migration CI green and API integration tests.
-- [ ] Security review and account recovery/email verification.
+- [x] PostgreSQL migration CI against a disposable database, applied on every pull request.
+- [x] API integration tests.
+- [ ] Security review.
+- [ ] Account recovery and email verification.
 
 ## Phase 2 — 7DTD first server integration
 
@@ -35,10 +37,13 @@
 ## Phase 4 — Website, commerce and community
 
 - [x] Account and catalog UI foundations.
-- [ ] Discord/Steam OAuth ownership verification and secure account recovery.
-- [ ] Payment provider sandbox and signed webhook verification.
-- [ ] Order reconciliation, refunds and entitlements.
-- [ ] Reward delivery workers and idempotent game confirmation.
+- [x] Discord and Steam OAuth ownership verification.
+- [ ] Secure account recovery and email verification.
+- [x] Payment provider sandbox and signed webhook verification.
+- [x] Entitlements.
+- [ ] Order reconciliation and refunds.
+- [x] Reward delivery worker with lease renewal and fenced claim/acknowledge.
+- [ ] Verified in-game reward confirmation.
 - [ ] Admin interface and community features.
 
 ## Phase 5 — ARK
