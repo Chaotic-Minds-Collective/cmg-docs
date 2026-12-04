@@ -5,13 +5,16 @@
 The Next.js website is a separate application. It uses server-side proxy routes to Core. Player bearer tokens remain in HttpOnly cookies and are never returned to browser JavaScript.
 
 Current pages and API proxies:
-- Account registration, login, logout and profile
-- Player entitlements
-- Product catalogue and pending order API foundation
+- Account registration, login, logout, profile, and linked Discord/Steam identities
+- Player entitlements and order history
+- Product catalogue, idempotent order creation, and wallet-funded payment
+- Stripe test-mode checkout (status check and hosted session creation)
 - Public production server status
 - Validated plugin catalogue
 
-Checkout and payment provider integration are not enabled.
+Test-mode checkout is implemented and wired end to end, but it is inert unless Core is configured with `PAYMENTS_ENABLED`, a Stripe test-mode secret key, a webhook signing secret, and HTTPS success/cancel URLs. Core rejects live keys, so no live payments are accepted. Refunds and reconciliation are not implemented.
+
+Account recovery and email verification are not implemented. Do not treat an account email as a recovery factor yet.
 
 ## Glitch Bot
 

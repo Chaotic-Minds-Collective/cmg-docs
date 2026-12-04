@@ -13,14 +13,18 @@
 - [x] Review and merge foundational PRs.
 
 ## Phase 2 — Identity and API
-- [ ] Player registration and secure login/recovery.
+- [x] Player registration and login with opaque bearer sessions.
+- [ ] Account recovery: email verification and password reset.
 - [x] Discord and Steam account linking with proof of ownership.
 - [x] Scoped permission enforcement for user and service identities.
-- [ ] API versioning, request validation, rate limiting and audit coverage.
-- [ ] API contract tests and OpenAPI documentation.
+- [x] Request validation and per-route rate limiting.
+- [x] Audit logging for authentication and administrative operations.
+- [ ] API versioning.
+- [x] API contract tests.
+- [ ] OpenAPI documentation.
 
 ## Phase 3 — Existing applications
-- [ ] Integrate website with Core account and game catalog APIs.
+- [x] Integrate website with Core account, catalog, server and plugin APIs.
 - [x] Integrate Glitch Bot using a dedicated service identity.
 - [x] Preserve bot-native features during Core outages.
 - [ ] Add integration health and reconnect behavior.
@@ -33,7 +37,9 @@
 - [ ] ARK adapter when first two game integrations are stable.
 
 ## Phase 5 — Community and commerce
-- [ ] Community tickets, moderation cases, announcements and events.
+- [x] Discord onboarding: rules acceptance, verification, game selection and ticket lifecycle.
+- [ ] Moderation cases.
+- [ ] Announcements and scheduled community events.
 - [x] Product catalog and game-specific product mappings.
 - [x] Payment sandbox and signed webhook verification.
 - [x] Entitlements, append-only wallet ledger and reward queue.
